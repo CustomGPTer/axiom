@@ -10,7 +10,33 @@
 
 ## About Axiom
 
-Axiom is a free scientific calculator for Android: a textbook display, exact fractions, roots and π, algebra, equations with the working, graphs, statistics, matrices, complex numbers, base-N and a unit converter. No adverts, no account, no internet.
+Axiom shows sums the way a textbook writes them, gives exact answers, and explains any error in plain English.
+
+### Calculating
+
+- **Textbook display:** Fractions are stacked, roots stretch over what they cover and powers are raised.
+- **Exact answers:** sin 15° is (√6 − √2)/4 as well as 0.2588190451, and one tap switches between them.
+- **An honest equals sign:** An exact answer is shown with =, a rounded one with ≈.
+- **Errors in plain English:** A mistake is underlined where it is, with a sentence that says what is wrong.
+
+### Maths
+
+- **Algebra:** Simplify, expand, factorise, differentiate and integrate formulas in x, y and z.
+- **Equations with working:** Quadratics, cubics, and two or three simultaneous equations, with the steps shown.
+- **Graphs:** Up to four formulas. Drag, pinch, read a curve, and find crossings and turning points.
+- **Statistics, matrices, complex numbers and base-N:** A list's every statistic, matrices up to 4 × 4, sums with i, and binary to hexadecimal.
+
+### Tools
+
+- **Unit converter:** Twelve kinds of unit, with every factor the exact legal definition.
+- **Shapes and triangles:** Areas and volumes of twelve shapes, and a solver for any triangle.
+- **Your own functions, memories and history:** Save formulas as f and g, six memories, and a searchable history with pins.
+
+### Your way
+
+- **Eight themes and six accents:** Light, dark and black, with a stronger-contrast option.
+- **On its side and on tablets:** The keys sit beside the sum.
+- **A widget and a backup file:** A home-screen calculator, and everything saved to one file.
 
 ## Download the Axiom APK
 
